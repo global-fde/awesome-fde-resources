@@ -40,6 +40,10 @@
 ## 最佳实践
 
 - [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) — ML 部署、监控、版本管理和扩展实践。
+- [FDE Council: FDE Framework v0.5](https://www.fdecouncil.com/framework/) - Open competency framework for FDEs: 11 core domains plus Regulation, Compliance and Responsible AI, three levels, with JSON and CSV files under CC BY 4.0. Public draft that has not been validated by a job task analysis and is not a certification.
+- [FDE Council: In-house vs consultant FDEs, 90 days of job postings](https://www.fdecouncil.com/research/in-house-vs-consultant-fde/) - Original study of 90 days of FDE job postings comparing in-house and consultant roles, with a free CSV dataset.
+
+
 - [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) — 从 Agent 原型走向企业生产部署的代码教程。
 - [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) — Agent Memory、权限、评估、MCP 和可观测性模式。
 - [benchflow-ai/awesome-evals](https://github.com/benchflow-ai/awesome-evals) — Agent 评估资料与基准集合。
