@@ -32,3 +32,44 @@ resources:
     source_verified_on: 2026-08-02
     editorial_state: featured
     conflict_of_interest: none
+
+  - id: fde-council-framework-v05
+    title: "FDE Framework v0.5 (public draft)"
+    url: "https://www.fdecouncil.com/framework/"
+    author: "FDE Council"
+    language:
+      - en
+    resource_type: book
+    evidence_type:
+      - practitioner-guide
+    topics:
+      - role-and-career
+      - delivery
+    fde_relevance: >-
+      Open, vendor-neutral competency framework for FDEs with 11 core domains,
+      a cross-cutting Regulation, Compliance and Responsible AI domain, and
+      three levels. Draft; not validated by a job task analysis.
+    access: free-to-read
+    license_note: >-
+      CC BY 4.0. Cite via concept DOI 10.5281/zenodo.24611721.
+    source_verified_on: 2026-12-14
+    conflict_of_interest: "Submitter is the founder and editor of FDE Council."
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
