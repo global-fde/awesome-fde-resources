@@ -40,6 +40,10 @@ We prefer credible books, guides, production practices, real implementations, an
 ## Best practices
 
 - [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) - Libraries and practices for deploying, monitoring, versioning, and scaling ML.
+- [FDE Council: FDE Framework v0.5](https://www.fdecouncil.com/framework/) - Open competency framework for FDEs: 11 core domains plus Regulation, Compliance and Responsible AI, three levels, with JSON and CSV files under CC BY 4.0. Public draft that has not been validated by a job task analysis and is not a certification.
+- [FDE Council: In-house vs consultant FDEs, 90 days of job postings](https://www.fdecouncil.com/research/in-house-vs-consultant-fde/) - Original study of 90 days of FDE job postings comparing in-house and consultant roles, with a free CSV dataset.
+
+
 - [NirDiamant/agents-towards-production](https://github.com/NirDiamant/agents-towards-production) - Code-first tutorials from agent prototype to enterprise deployment.
 - [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) - Patterns for agent memory, permissions, evals, MCP, and observability.
 - [benchflow-ai/awesome-evals](https://github.com/benchflow-ai/awesome-evals) - Focused collection of agent evaluation resources and benchmarks.
