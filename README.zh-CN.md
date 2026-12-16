@@ -82,6 +82,7 @@
 - [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) — 构建可靠 Agent 的 Runtime 与编排框架。
 - [google/agents-cli](https://github.com/google/agents-cli) — 用于在 Google Cloud 创建、评估、治理和部署 Agent 的 CLI 与 Skills。
 - [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) — 支持 SDK、MCP、Docker 和 Kubernetes 的安全可扩展 Agent Sandbox Runtime。
+- [TestMu Embody](https://www.testmuai.com/embody/) — 已部署的智能体通过 MCP 租用托管机器，在真实 iPhone 或 Android 手机、带 Xcode 的 Mac 或 Linux 桌面上验证自己的工作；TestMu AI 的闭源服务。
 - [microsoft/PyRIT](https://github.com/microsoft/PyRIT) — Microsoft 开源的生成式 AI 风险识别与红队测试框架。
 - [langwatch/scenario](https://github.com/langwatch/scenario) — 通过模拟用户和边界场景测试多轮 Agent 行为，并可接入不同评估框架。
 - [snyk/agent-scan](https://github.com/snyk/agent-scan) — 扫描 Agent、MCP Server 和 Skills 中提示注入与安全问题的工具。
